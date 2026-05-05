@@ -135,10 +135,6 @@ VITE_GEMINI_API_KEY=your_google_gemini_api_key
 - Review AI-generated code before deployment
 - Implement proper authentication before production
 
-## 📝 License
-
-This project is part of a Design Patterns course. Check LICENSE file for details.
-
 ## 🤝 Contributing
 
 Contributions are welcome! Please feel free to submit a Pull Request.
@@ -149,13 +145,3 @@ For issues and questions:
 - Check existing GitHub issues
 - Create a new issue with detailed description
 - Include error messages and reproduction steps
-
-## 🙏 Acknowledgments
-
-- Google Gemini AI for code generation capabilities
-- React community for excellent libraries and tooling
-- All contributors and users
-
----
-
-**Happy Building! 🎉**
